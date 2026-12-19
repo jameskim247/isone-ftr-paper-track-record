@@ -11,6 +11,8 @@ MARKET='ISO-NE'
 PRODUCT='FTR'
 NAME='Financial Transmission Rights'
 BASIS='P&L includes modeled fees and settlement adjustments. Financing, price impact and overhead are excluded.'
+NOTICE='**Under revision (December 19, 2026).** A review of the auction assumptions behind these simulated results found that alternative treatments of competing bids produce materially different results, including losses. The figures below should not be relied on as representative of expected performance. They will be replaced when the review is complete.'
+NOTICE_PDF='UNDER REVISION: auction assumptions are under review. These figures are not representative of expected performance.'
 TAG='isone'+'-'+PRODUCT.lower()
 ROOT=Path(__file__).resolve().parents[1]
 D='data/docs/'
@@ -167,7 +169,7 @@ def build(a):
         home=page=='README.md'
         rel='' if home else '../../'
         links=f'[Investor brief (PDF)]({rel+BRIEF}) · '+(f'[Investor overview]({OVERVIEW})' if home else '[Record](../../README.md)')
-        heading='# '+title+'\n\n'+intro+'\n\n'+links+'\n\n'
+        heading='# '+title+'\n\n'+intro+'\n\n'+links+'\n\n> '+NOTICE+'\n\n'
         record='## Performance\n\n'+headline+'\n\n'+metrics+'\n\n## Cumulative P&L and drawdown\n\n![Daily cumulative P&L and drawdown]('+rel+GRAPH+')\n\n## Annual results\n\n'+annual_table
         foot='## Risk\n\n'+risk+' [Annual risk breakdown]('+rel+'data/risk/stress.csv)\n\n'+BASIS
         foot+=" The historical simulation scales a fixed portfolio, including losses and fees. Capacity at this size is unverified. There were no actual awards. January 2023 was idle. Data through November 2026 are retrospective. Subsequent results require a pre-close paper record."
@@ -180,6 +182,7 @@ def build(a):
     cv=Canvas();t=cv.text
     t(40,39,'CurrentIQ',14,True,teal);t(442,39,'INVESTOR BRIEF    /    USD',9,True,slate);cv.rule(40,54,572,54)
     t(40,91,MARKET+' '+PRODUCT+' Trading',26,True);t(40,113,headline,10,False,slate)
+    t(40,130,NOTICE_PDF,9,True,red)
     for u,k,v in [(40,'NET P&L',usd(total)),(237,'ANNUALIZED SHARPE',format(sr,'.3f')),(410,'MAXIMUM DAILY DRAWDOWN',usd(dd))]:
         t(u,146,k,8,True,slate);t(u,173,v,19,True,teal if u<410 else red)
     cv.rule(40,191,572,191);graph(a,cv,26,197)

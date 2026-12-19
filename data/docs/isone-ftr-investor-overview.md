@@ -4,6 +4,8 @@
 
 [Investor brief (PDF)](../../data/docs/currentiq-isone-ftr-investor-brief.pdf) · [Record](../../README.md)
 
+> **Under revision (December 19, 2026).** A review of the auction assumptions behind these simulated results found that alternative treatments of competing bids produce materially different results, including losses. The figures below should not be relied on as representative of expected performance. They will be replaced when the review is complete.
+
 ## Performance
 
 January 2023 – November 2026 · 47 delivery months · Simulated results in USD
