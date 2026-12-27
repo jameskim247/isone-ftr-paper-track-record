@@ -1,0 +1,2 @@
+start,end,months,observations_per_year,total_usd,annualized_usd,annualized_sharpe,month_end_drawdown_usd,annual_roc,daily_drawdown_usd
+2023-01-01,2026-08-31,44,12,1608783.876870,438759.239146,3.10011320,-95511.610330,0.365632699,
