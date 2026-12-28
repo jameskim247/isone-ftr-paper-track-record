@@ -7,6 +7,8 @@ After modeled auction execution and settlement charges. We selected this strateg
 
 [One-page brief](investor-brief.pdf) · [Records and CSV guide](data/README.md) · [Methodology](methodology.md) · [All markets](https://github.com/jameskim247/currentiq-ftr-trading)
 
+**Record change · December 27, 2026.** This simulation replaces the [previous report](https://github.com/jameskim247/isone-ftr-paper-track-record/tree/80b80079649e72b9360f767fe666eb403d1925f1). Its results stand alone. Earlier figures and paper decisions are excluded.
+
 ## Results
 
 | Strategy | P&L / year | Sharpe | ROC | Max drawdown | Worst month | Positive months |

@@ -5,7 +5,7 @@
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
     ".github/workflows/checks.yml": "2ec80145b1eda793f55a9e81cd03a5b9383450fdb2b6ed29109f39bc9cffc5e9",
-    "README.md": "c62e739590896edaee7b92a6adbf780eeee213f9783d88598c36bf0e6dce8f89",
+    "README.md": "cb4c00852911050628229cfd42076a1324e701791833d0d80e6754cb62c419a9",
     "assets/currentiq.png": "a76db173b8e895a6a73d12e6e072ffc90c73e9a17caadd01307e4b4ea91b3825",
     "assets/performance.png": "7b5e7ea54f95a03fd2bd36b1f73f3c7b96a00a250890d571f565785353b47826",
     "commitments.csv": "b385da313306b8cbb4805e8041b1c12a7d9a1d7c80ed6344240233dd894ed070",
